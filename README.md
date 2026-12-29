@@ -1,4 +1,4 @@
-Karl2D has seized development and is longer maintained. Feel free to make a fork or take bits of Karl2D as basis for a new project. You do not need to attribute me.
+This is a fork of [Karl2D](https://github.com/karl-zylinski/karl2d) by Karl Zylinski, who has stopped developing it. It is maintained by Evan Martinez.
 
 ---
 
@@ -253,3 +253,11 @@ AI aided the creation of some late parts of the library, such as:
 - Android platform and android build tools
 
 ## Have fun!
+
+## License
+
+zlib, see [LICENSE](LICENSE). These parts have their own:
+
+- `default_fonts/roboto.ttf`: Apache License 2.0, see [roboto-LICENSE.txt](default_fonts/roboto-LICENSE.txt). Font data copyright Google 2011. Roboto is a trademark of Google.
+- `opentype` and `vorbis`: see the `LICENSE` file in each folder.
+- Some of the examples: see the `LICENSE` file in their folders.
