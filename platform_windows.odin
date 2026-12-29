@@ -73,6 +73,8 @@ windows_init :: proc(
 		lpszClassName = CLASS_NAME,
 		hInstance = instance,
 		hCursor = win32.LoadCursorA(nil, win32.IDC_ARROW),
+		// Black until the first frame. Without a brush the window is white when it opens.
+		hbrBackground = win32.HBRUSH(win32.GetStockObject(win32.BLACK_BRUSH)),
 	}
 
 	win32.RegisterClassW(&cls)
